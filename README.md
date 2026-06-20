@@ -37,20 +37,3 @@
 | Vite | Сборка и dev-сервер |
 | Tailwind CSS v4 | Стилизация, тёмная тема |
 
-## Запуск проекта локально
-
-```bash
-npm install
-npm run dev
-```
-
-Откроется на [http://localhost:5173](http://localhost:5173)
-
-```bash
-npm run build   # production-сборка → папка dist/
-npm run preview # локальный предпросмотр production-сборки
-```
-
-## Деплой
-
-Проект готов к деплою на Vercel или Netlify одной командой — `vite build` генерирует статичную сборку в `dist/`.
